@@ -1,0 +1,37 @@
+# Source files
+src/
+tsconfig.json
+
+# Development files
+.vscode/
+.prettierrc.js
+.prettierignore
+eslint.config.js
+claude.md
+
+# Examples (not needed in published package)
+examples/
+
+# Tests (if you add them later)
+tests/
+*.test.ts
+*.spec.ts
+
+# Git
+.git/
+.gitignore
+
+# Node
+node_modules/
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Environment
+.env
+.env.local

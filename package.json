@@ -1,6 +1,6 @@
 {
   "name": "@devarshmavani/card-engine",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "description": "A reusable, type-safe card game engine library for TypeScript. Build card games like Rummy, Teen Patti, Poker with fully typed game states and events.",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",

@@ -75,7 +75,7 @@ export class EventEmitter<TEvents extends EventMap = EventMap> {
    * @param eventName The name of the event to emit
    * @param data Data to pass to the event listeners
    */
-  async emit<K extends keyof TEvents>(eventName: K, data: TEvents[K]): Promise<void> {
+  emit<K extends keyof TEvents>(eventName: K, data: TEvents[K]): void {
     const event = eventName as string;
     const callbacks = this.events.get(event);
     if (!callbacks) return;
@@ -83,7 +83,7 @@ export class EventEmitter<TEvents extends EventMap = EventMap> {
     // Create a copy to avoid issues if callbacks modify the listeners array
     const callbacksCopy = [...callbacks];
     for (const callback of callbacksCopy) {
-      await callback(data);
+      void callback(data);
     }
   }
 

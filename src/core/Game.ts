@@ -49,7 +49,7 @@ export class Game<TState extends GameState = GameState> extends EventEmitter<Gam
   constructor(ruleEngine: RuleEngine<TState>, deck?: Deck) {
     super();
     this.players = [];
-    this.deck = deck || Deck.createStandardDeck();
+    this.deck = deck ?? Deck.createStandardDeck();
     this.currentTurnIndex = 0;
     this.state = {} as TState;
     this.ruleEngine = ruleEngine;
